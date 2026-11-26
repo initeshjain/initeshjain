@@ -1,0 +1,73 @@
+<svg width="900" height="135" viewBox="0 0 900 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadow-card" x="-5%" y="-10%" width="112%" height="135%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.06" />
+    </filter>
+  </defs>
+
+  <style>
+    .card-val {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .card-label {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      fill: #64748B;
+      text-transform: uppercase;
+    }
+    .card-sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 11px;
+      fill: #94A3B8;
+    }
+  </style>
+
+  <!-- Card 1: 10M+ Daily Microservice Transactions -->
+  <g transform="translate(10, 10)">
+    <g transform="rotate(-1.2 105 55)">
+      <rect x="0" y="0" width="206" height="110" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#shadow-card)" />
+      <rect x="70" y="-6" width="65" height="13" rx="2" fill="#FEF08A" opacity="0.85" />
+      <text x="20" y="46" class="card-val" fill="#2563EB">10M+</text>
+      <text x="20" y="70" class="card-label">Daily Transactions</text>
+      <text x="20" y="90" class="card-sub">Microservices query optimized</text>
+    </g>
+  </g>
+
+  <!-- Card 2: 17+ Enterprise Platforms Monitored -->
+  <g transform="translate(232, 10)">
+    <g transform="rotate(1.1 105 55)">
+      <rect x="0" y="0" width="206" height="110" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#shadow-card)" />
+      <rect x="70" y="-6" width="65" height="13" rx="2" fill="#E2E8F0" opacity="0.9" />
+      <text x="20" y="46" class="card-val" fill="#059669">17+</text>
+      <text x="20" y="70" class="card-label">Platforms Monitored</text>
+      <text x="20" y="90" class="card-sub">Hawk Eye (Go + React)</text>
+    </g>
+  </g>
+
+  <!-- Card 3: 80% Deployment Failure Reduction -->
+  <g transform="translate(454, 10)">
+    <g transform="rotate(-0.8 105 55)">
+      <rect x="0" y="0" width="206" height="110" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#shadow-card)" />
+      <rect x="70" y="-6" width="65" height="13" rx="2" fill="#FEF08A" opacity="0.85" />
+      <text x="20" y="46" class="card-val" fill="#D97706">-80%</text>
+      <text x="20" y="70" class="card-label">Deploy Failures</text>
+      <text x="20" y="90" class="card-sub">CI/CD pipeline automation</text>
+    </g>
+  </g>
+
+  <!-- Card 4: 14-Member DevOps Leadership -->
+  <g transform="translate(676, 10)">
+    <g transform="rotate(1.4 105 55)">
+      <rect x="0" y="0" width="206" height="110" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" filter="url(#shadow-card)" />
+      <rect x="70" y="-6" width="65" height="13" rx="2" fill="#E2E8F0" opacity="0.9" />
+      <text x="20" y="46" class="card-val" fill="#4F46E5">14</text>
+      <text x="20" y="70" class="card-label">Engineers Led</text>
+      <text x="20" y="90" class="card-sub">DevOps &amp; SRE Tech Lead</text>
+    </g>
+  </g>
+</svg>

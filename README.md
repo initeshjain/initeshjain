@@ -1,45 +1,156 @@
-
-![MasterHead](https://preview.redd.it/ignore-for-my-git-v0-a1m991yttwqc1.png?width=1080&crop=smart&auto=webp&s=22df33632164c0a7f0b996394b26e1322f1fe0bd)
-<h1 align="center">Hola! I'm Nitesh</h1>
-  <div align="center" >
-    <img src="https://avatars.githubusercontent.com/u/47496910?v=4" alt="pfp" style="height: 250px; width: 250px; border-radius: 50%; object-fit: cover;"/>
-  </div>
-
-<h3 align="center">I am a software engineer at TCS@Kroger and wanna be filmaker!</h3>
-
-# 💫 About Me:
-<div style="display: flex; align-items: center;">
-  <div style="flex: 1;">
-    TCS@Kroger | Amateur Filmmaker | Full Stack Developer | Debugging Life<br><br>🔭 I’m currently working on<a href="https://github.com/initeshjain/artisan/"> <b>Artisan</b> </a><br>🌱 I’m currently learning Golang and LLD<br>📫 How to reach me nitesh.exe@gmail.com<br>⚡ Resume - <a href="https://initeshjain.github.io">https://initeshjain.github.io</a><br>
-  </div>
-
+<div align="center">
+  <img src="./assets/header.svg" width="100%" alt="Nitesh K Jain - Workshop Index" />
 </div>
 
+<br/>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/initeshjain) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/initeshjain) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@initeshjain) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/15761264) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/initeshjain) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nitesh.exe@gmail.com) 
+<div align="center">
+  <a href="https://initeshjain.github.io">
+    <img src="https://img.shields.io/badge/Portfolio%20Index-initeshjain.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/initeshjain">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:nitesh.exe@gmail.com">
+    <img src="https://img.shields.io/badge/Direct%20Dispatch-nitesh.exe%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://x.com/initeshjain">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+</div>
 
-# 💻 Tech Stack:
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=plastic&logo=go&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=plastic&logo=graphql&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=plastic&logo=Cloudflare&logoColor=white) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=plastic&logo=datadog&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=plastic&logo=digitalOcean&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=plastic&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=plastic&logo=apollo-graphql) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=plastic&logo=bun&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=plastic&logo=expo&logoColor=#D04A37) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=plastic&logo=pnpm&logoColor=f69220) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=plastic&logo=radix-ui&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=plastic&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=plastic&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=plastic&logo=react%20query&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=plastic&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=plastic&logo=yarn&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=plastic&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=plastic&logo=neo4j&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![PlanetScale](https://img.shields.io/badge/planetscale-%23000000.svg?style=plastic&logo=planetscale&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=plastic&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=plastic&logo=Prisma&logoColor=white) ![Quill](https://img.shields.io/badge/Quill-52B0E7?style=plastic&logo=apache&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=plastic&logo=confluence&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=plastic&logo=grafana&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=plastic&logo=kubernetes&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=plastic&logo=elasticsearch) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white) ![Rancher](https://img.shields.io/badge/rancher-%230075A8.svg?style=plastic&logo=rancher&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=plastic&logo=Prometheus&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=plastic&logo=prettier&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=initeshjain&theme=dracula&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=initeshjain&theme=dracula&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=initeshjain&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=initeshjain&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
+<!-- METRICS BENCH: TACTILE INDEX CARDS -->
+<div align="center">
+  <img src="./assets/metrics.svg" width="100%" alt="Production Metrics Cards" />
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<br/>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=initeshjain&limit=5&theme=great-gatsby&combine_all_yearly_contributions=true)
+<!-- SYSTEM ARCHITECTURE TRANSIT MAP -->
+<div align="center">
+  <img src="./assets/live-map.svg" width="100%" alt="System Signal Map" />
+</div>
+
+<br/>
+
+### 📐 Engineering Principles & Working Stance
+
+> **Offline & Local-First by Default** · **Deterministic Boundaries Over Magic** · **Tracing at Every Token Layer** · **Latency You Can Measure in Milliseconds**
+
+```yaml
+station: "Software Engineer (Full Stack + AI) @ winter.io"
+heritage: "Software Engineer & DevOps Tech Lead @ TCS (The Kroger Co.)"
+engineering_bench:
+  languages: ["Golang (High-concurrency microservices)", "Python (Agent runtimes & RAG pipelines)", "TypeScript / React"]
+  ai_runtimes: ["LangGraph / LangChain", "OpenAI Realtime API (WebSockets)", "LangFuse Tracing", "Qdrant / Vector Stores"]
+  infrastructure: ["Kubernetes", "Docker", "AWS / Azure", "GitHub Actions CI/CD", "Kafka / RabbitMQ"]
+current_mission: "Architecting autonomous agents and voice systems with verified telemetry and sub-second reaction loops."
+```
 
 ---
-[![](https://visitcount.itsvg.in/api?id=initeshjain&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/initeshjain) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/initeshjain) 
+### 🗂️ The Bench: Selected Tools & Projects
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table>
+  <tr>
+    <!-- Project 1 -->
+    <td width="50%" valign="top">
+      <div style="padding: 12px;">
+        <span style="font-size: 10px; font-weight: bold; background: #EEF2FF; color: #3730A3; padding: 3px 8px; border-radius: 4px;">AI / AGENTIC</span>
+        <span style="font-size: 10px; font-weight: bold; background: #DCFCE7; color: #166534; padding: 3px 8px; border-radius: 4px;">LOCAL VECTOR</span>
+        <h3 style="margin-top: 8px; margin-bottom: 4px;">🧠 Super Memory</h3>
+        <p style="color: #475569; font-size: 13px; line-height: 1.5;">
+          Conversational cognitive recall assistant using LangChain and Qdrant. Parses unstructured memories and answers questions with verified context grounding.
+        </p>
+        <p style="margin-top: 8px;">
+          <a href="https://github.com/initeshjain/super-memory"><b>Inspect Source ↗</b></a>
+        </p>
+      </div>
+    </td>
+    <!-- Project 2 -->
+    <td width="50%" valign="top">
+      <div style="padding: 12px;">
+        <span style="font-size: 10px; font-weight: bold; background: #FEF3C7; color: #92400E; padding: 3px 8px; border-radius: 4px;">RAG SYSTEM</span>
+        <span style="font-size: 10px; font-weight: bold; background: #F1F5F9; color: #334155; padding: 3px 8px; border-radius: 4px;">DOCKERIZED</span>
+        <h3 style="margin-top: 8px; margin-bottom: 4px;">📄 ChatPDF-RAG</h3>
+        <p style="color: #475569; font-size: 13px; line-height: 1.5;">
+          Instant document intelligence engine. Parses enterprise PDFs into semantic vector chunks for real-time querying without external SaaS dependency.
+        </p>
+        <p style="margin-top: 8px;">
+          <a href="https://github.com/initeshjain/ChatPDF-RAG"><b>Inspect Source ↗</b></a>
+        </p>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <!-- Project 3 -->
+    <td width="50%" valign="top">
+      <div style="padding: 12px;">
+        <span style="font-size: 10px; font-weight: bold; background: #E0E7FF; color: #3730A3; padding: 3px 8px; border-radius: 4px;">GOLANG SYSTEMS</span>
+        <span style="font-size: 10px; font-weight: bold; background: #F3E8FF; color: #6B21A8; padding: 3px 8px; border-radius: 4px;">CONCURRENCY</span>
+        <h3 style="margin-top: 8px; margin-bottom: 4px;">⚡ Go FTP Microservice</h3>
+        <p style="color: #475569; font-size: 13px; line-height: 1.5;">
+          High-throughput file transfer server implemented in Go with custom protocol handling, lightweight concurrency pools, and zero runtime baggage.
+        </p>
+        <p style="margin-top: 8px;">
+          <a href="https://github.com/initeshjain/golang-ftp-server"><b>Inspect Source ↗</b></a>
+        </p>
+      </div>
+    </td>
+    <!-- Project 4: NPM & Dev Tools -->
+    <td width="50%" valign="top">
+      <div style="padding: 12px;">
+        <span style="font-size: 10px; font-weight: bold; background: #FCE7F3; color: #9D174D; padding: 3px 8px; border-radius: 4px;">NPM PACKAGE</span>
+        <span style="font-size: 10px; font-weight: bold; background: #E0F2FE; color: #075985; padding: 3px 8px; border-radius: 4px;">TYPESCRIPT</span>
+        <h3 style="margin-top: 8px; margin-bottom: 4px;">📦 Quick React Pagination</h3>
+        <p style="color: #475569; font-size: 13px; line-height: 1.5;">
+          Zero-dependency, accessible pagination engine for modern React & TypeScript applications published to NPM registry.
+        </p>
+        <p style="margin-top: 8px;">
+          <a href="https://www.npmjs.com/package/quick-react-pagination"><b>NPM Registry ↗</b></a> · <a href="https://github.com/initeshjain/quick-react-pagination"><b>GitHub ↗</b></a>
+        </p>
+      </div>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 Real-Time Telemetry & Contribution Graph
+
+<div align="center">
+  <table border="0">
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/initeshjain">
+          <img src="https://github-readme-stats.vercel.app/api?username=initeshjain&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&border_radius=10" alt="Nitesh's GitHub Stats" width="100%" />
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://github.com/initeshjain">
+          <img src="https://github-readme-streak-stats.herokuapp.com/?user=initeshjain&theme=tokyonight&hide_border=true&border_radius=10" alt="Streak Stats" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/initeshjain">
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=initeshjain&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&border_radius=10" alt="Top Languages" width="100%" />
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://github.com/initeshjain">
+          <img src="https://github-readme-activity-graph.vercel.app/graph?username=initeshjain&theme=tokyo-night&hide_border=true&area=true&border_radius=10" alt="Contribution Graph" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+<div align="center">
+  <sub>Built by hand · Designed with tactile engineer aesthetics inspired by drafting benches · <a href="https://github.com/initeshjain">Explore All Repositories ↗</a></sub>
+</div>
